@@ -15,7 +15,7 @@ The scheme is: `<year>-<month>-<number>`
   1. Fill out the information, using an appropriate version name as described above.
   1. Click "publish release".
 1. Put the source code onto the server.
-  1. Use the credentials on the Google Drive or in buzzport to sftp into ftp.gtsailing.org
+  1. Use the credentials on the Google Drive or on the Sailing Club's TSquare site to sftp into ftp.gtsailing.org
   1. Copy the updated source code to the server. I suggest using something like Beyond Compare.
   1. Make sure that you do not accidentally change `/includes/common/settings.php`.
 1. **Make sure everything looks good on [gtsailing.org](http://gtsailing.org)!**
